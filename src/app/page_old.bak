@@ -61,7 +61,7 @@ const FEATURED_PROJECTS: Project[] = [
     ],
   },
   {
-    title: "Nuclear Particle Detectors Assembly and Testing Fixtures",
+    title: "Radiation Detectors Assembly and Testing Fixtures",
     tagline:
       "Designed and built mechanical fixtures for detector assembly, alignment, and HV testing.",
     tags: ["Mechanical Design", "Fabrication", "Instrumentation"],
@@ -80,7 +80,7 @@ const FEATURED_PROJECTS: Project[] = [
   {
     title: "Computational Fluid Dynamics Simulations(CFD) and Static Structural Simulations",
     tagline:
-      "Performed CFD and Static Structural Simulations using ANSYS software for various engineering projects including nuclear particle detectors.",
+      "Performed CFD and Static Structural Simulations using ANSYS software for various engineering projects including radiation particle detectors.",
     tags: ["CFD", "ANSYS", "Structural Analysis", "Simulation"],
     highlights: [
       "Conducted fluid flow simulations to optimize flow systems for detector systems.",
@@ -107,7 +107,7 @@ const FEATURED_PROJECTS: Project[] = [
     ],
   },
   {
-    title: "Graph Neural Networks(GNNs) for Nuclear Particle Tracking",
+    title: "Graph Neural Networks(GNNs) for Subatomic Particle Tracking",
     tagline:
       "Implemented GNN architectures to enhance particle tracking accuracy in high-rate nuclear physics experiments.",
     tags: ["Graph Neural Networks", "Detector ML", "Reconstruction"],

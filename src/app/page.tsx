@@ -1,6 +1,7 @@
 // app/page.tsx
 import Link from "next/link";
 import SiteNav from "@/app/components/SiteNav";
+import SiteFooter from "@/app/components/SiteFooter";
 import { FEATURED_PROJECTS, SITE, CURRENT, WORK_LOGOS, projectSlug } from "@/app/lib/site";
 import Image from "next/image";
 
@@ -493,15 +494,18 @@ export function HeroWix() {
 }
 export default function Page() {
   return (
-    <div className="bg-white text-zinc-900">
-      <SiteNav />
+    <div className="viewport-height flex flex-col overflow-hidden bg-white text-zinc-900">
+      <div className="shrink-0">
+        <SiteNav />
+      </div>
 
       <main
         className={[
-          "viewport-height overflow-y-auto",
+          "min-h-0 flex-1 overflow-y-auto overscroll-y-contain",
           "snap-y snap-mandatory",
           "scroll-smooth motion-reduce:scroll-auto",
-          "scroll-pt-0",
+          // Adjust this constant if extra space below the navigation is desired.
+          "scroll-pt-[0px]",
         ].join(" ")}
       >
         <section className="snap-start section-min-height">
@@ -529,13 +533,9 @@ export default function Page() {
         <section className="snap-start section-min-height">
           <NavTiles />
         </section>
-        <section className="snap-start">
-          <footer className="border-t border-zinc-200 py-8">
-            <div className="mx-auto w-full max-w-6xl px-5 text-xs text-zinc-500">
-              © {new Date().getFullYear()} {SITE.name}
-            </div>
-          </footer>
-        </section>
+        <div className="snap-end">
+          <SiteFooter />
+        </div>
       </main>
     </div>
   );

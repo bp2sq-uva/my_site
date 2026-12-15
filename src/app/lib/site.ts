@@ -204,8 +204,8 @@ export const FEATURED_PROJECTS: Project[] = [
     Post experiment, data analysis and event reconstruction were carried out using C++ and Python based workflows. The collected datasets were processed, calibrated, and reconstructed, and physics observables relevant to the neutron form factor extraction were produced from the final analysis outputs.`,
       },
   {
-    title: "Graph Neural Networks (GNNs) for Nuclear Particle Tracking",
-    slug: "graph-neural-networks-gnns-for-nuclear-particle-tracking",
+    title: "Graph Neural Networks (GNNs) for Subatomic Particle Tracking",
+    slug: "graph-neural-networks-gnns-for-subatomic-particle-tracking",
     tagline: "GNN architectures to improve tracking accuracy in high-rate detector data.",
     tags: ["Graph Neural Networks", "Detector ML", "Reconstruction"],
     highlights: [
@@ -238,7 +238,7 @@ export const FEATURED_PROJECTS: Project[] = [
     The project also included an added wind lense to the wind turbine blade to increase the efficiency and power output. CFD simulations were used to analyze the airflow around the wind lense and its impact on the overall performance of the wind turbine system.`,
   },
   {
-    title: "Nuclear Particle Detectors Assembly and Testing Fixtures",
+    title: "Radiation & Subatomic Particle Detectors Assembly and Testing Fixtures",
     slug: "nuclear-detector-fixtures",
     tagline: "Designed and built fixtures for assembly, alignment, and high-voltage testing.",
     tags: ["Mechanical Design", "Fabrication", "Instrumentation", "SOLIDWORKS", "Machining"],
@@ -252,7 +252,7 @@ export const FEATURED_PROJECTS: Project[] = [
       { src: "/projects/HV_2.webp", alt: "HV testing setup" },
       { src: "/projects/stretcher.webp", alt: "GEM stretcher apparatus" },
     ],
-    description: `This project involved designing and fabricating custom fixtures for the assembly, alignment, and high-voltage testing of nuclear particle detectors. The fixtures were engineered to meet precise mechanical and electrical requirements, ensuring accurate positioning and safe operation during testing. The designs were iteratively refined through collaboration with technicians and engineers, incorporating feedback from fabrication processes. All fixtures were validated to meet safety standards for laboratory use.`,
+    description: `This project involved designing and fabricating custom fixtures for the assembly, alignment, and high-voltage testing of radiation and subatomic particle detectors. The fixtures were engineered to meet precise mechanical and electrical requirements, ensuring accurate positioning and safe operation during testing. The designs were iteratively refined through collaboration with technicians and engineers, incorporating feedback from fabrication processes. All fixtures were validated to meet safety standards for laboratory use.`,
   },
   {
     title: "ML Assisted Hit Reconstruction for GEM Detector Based Particle Trackers",
