@@ -32,13 +32,13 @@ html {
 }
 
 .viewport-height {
-  height: 120vh;
-  height: 120svh;
+  height: 100vh;
+  height: 100svh;
 }
 
 .viewport-min-height {
-  min-height: 120vh;
-  min-height: 120svh;
+  min-height: 100vh;
+  min-height: 100svh;
 }
 
 .section-min-height {

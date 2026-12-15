@@ -501,7 +501,7 @@ export default function Page() {
           "viewport-height overflow-y-auto",
           "snap-y snap-mandatory",
           "scroll-smooth motion-reduce:scroll-auto",
-          "scroll-pt-20",
+          "scroll-pt-0",
         ].join(" ")}
       >
         <section className="snap-start section-min-height">
